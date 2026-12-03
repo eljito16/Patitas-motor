@@ -1,0 +1,19 @@
+# Patitas Motor
+
+Proyecto de JavaScript que representa el historial clínico de una mascota como una cadena de nodos enlazados.
+
+--------
+
+#
+1. Instala Node.js (versión LTS).
+2. Ejecuta:
+
+        node pruebas/nodos.js
+
+--------
+
+## Estructura
+
+- `src/Nodo.js`: clase `Nodo` (dato y siguiente).
+- `pruebas/nodos.js`: crea tres atenciones de Lola, las enlaza y las recorre.
+- `bitacora.md`: diagrama y decisiones.
